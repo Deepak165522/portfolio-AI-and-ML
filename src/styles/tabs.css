@@ -1,0 +1,29 @@
+.tabs {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  flex-wrap: nowrap;
+
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE */
+}
+
+.tabs::-webkit-scrollbar {
+  display: none; /* Chrome, Edge, Safari */
+}
+
+.tab {
+  flex-shrink: 0;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid transparent;
+  cursor: pointer;
+}
